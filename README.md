@@ -17,7 +17,7 @@ One midnight toast recipe: a single thick slice of sourdough, four ordinary pant
 python3 main.py
 ```
 
-Writes the recipe (386 characters, inside the 1–600 gate) to `/output/entry.txt`.
+Writes the recipe (384 characters, inside the 1–600 gate) to `/output/entry.txt`.
 
 ---
 

@@ -32,7 +32,7 @@ if __name__ == "__main__":
 # 4. Beginner friendly: toaster + spreading only, no cooking, no equipment.
 # 5. Detail: every quantity named (2 tbsp, 4 slices, 1 tsp, a pinch) in order.
 # 3-beat structure: toast dark -> peanut butter + pickles -> honey-chilli dare.
-# 386 chars = 64.3% of the 600 limit (sweet spot 55-80%); tight beats long.
+# 384 chars = 64.0% of the 600 limit (sweet spot 55-80%); tight beats long.
 # (opencode review 24/25: ending trimmed from "wide awake at 2 a.m." — the
-# hour was already in the title — to "suddenly awake", 3 chars shorter for
+# hour was already in the title — to "suddenly awake", 5 chars shorter for
 # the final tie-break where the smaller text wins.)
