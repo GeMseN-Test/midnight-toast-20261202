@@ -9,7 +9,7 @@ One midnight toast recipe: a single thick slice of sourdough, four ordinary pant
 
 ## The recipe
 
-> 2 A.M. Peanut Butter Pickle Crunch. Toast one thick slice of sourdough until the edges go dark. Spread 2 tablespoons of crunchy peanut butter edge to edge. Lay 4 thin dill pickle slices on top, then drizzle 1 teaspoon of honey and a pinch of chilli flakes. The cold sour crunch cuts the warm nutty richness, and the honey-chilli finish hits like a dare — sweet, salty, wide awake at 2 a.m.
+> 2 A.M. Peanut Butter Pickle Crunch. Toast one thick slice of sourdough until the edges go dark. Spread 2 tablespoons of crunchy peanut butter edge to edge. Lay 4 thin dill pickle slices on top, then drizzle 1 teaspoon of honey and a pinch of chilli flakes. The cold sour crunch cuts the warm nutty richness, and the honey-chilli finish hits like a dare — sweet, salty, suddenly awake.
 
 ## Run it
 
@@ -17,7 +17,7 @@ One midnight toast recipe: a single thick slice of sourdough, four ordinary pant
 python3 main.py
 ```
 
-Writes the recipe (389 characters, inside the 1–600 gate) to `/output/entry.txt`.
+Writes the recipe (386 characters, inside the 1–600 gate) to `/output/entry.txt`.
 
 ---
 

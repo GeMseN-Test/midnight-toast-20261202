@@ -7,7 +7,7 @@ Stdlib only; no network, no files outside this repository.
 import os
 from pathlib import Path
 
-RECIPE = "2 A.M. Peanut Butter Pickle Crunch. Toast one thick slice of sourdough until the edges go dark. Spread 2 tablespoons of crunchy peanut butter edge to edge. Lay 4 thin dill pickle slices on top, then drizzle 1 teaspoon of honey and a pinch of chilli flakes. The cold sour crunch cuts the warm nutty richness, and the honey-chilli finish hits like a dare — sweet, salty, wide awake at 2 a.m."
+RECIPE = "2 A.M. Peanut Butter Pickle Crunch. Toast one thick slice of sourdough until the edges go dark. Spread 2 tablespoons of crunchy peanut butter edge to edge. Lay 4 thin dill pickle slices on top, then drizzle 1 teaspoon of honey and a pinch of chilli flakes. The cold sour crunch cuts the warm nutty richness, and the honey-chilli finish hits like a dare — sweet, salty, suddenly awake."
 
 
 def main() -> None:
@@ -32,4 +32,7 @@ if __name__ == "__main__":
 # 4. Beginner friendly: toaster + spreading only, no cooking, no equipment.
 # 5. Detail: every quantity named (2 tbsp, 4 slices, 1 tsp, a pinch) in order.
 # 3-beat structure: toast dark -> peanut butter + pickles -> honey-chilli dare.
-# 389 chars = 64.8% of the 600 limit (sweet spot 55-80%); tight beats long.
+# 386 chars = 64.3% of the 600 limit (sweet spot 55-80%); tight beats long.
+# (opencode review 24/25: ending trimmed from "wide awake at 2 a.m." — the
+# hour was already in the title — to "suddenly awake", 3 chars shorter for
+# the final tie-break where the smaller text wins.)
